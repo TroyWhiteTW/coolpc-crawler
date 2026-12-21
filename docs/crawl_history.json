@@ -412,148 +412,60 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261130_212303.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261130_120345.csv",
     "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261130_060631.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261130_030642.csv",
-    "mode": "MAIN"
   },
   {
     "file": "coolpc_20261130_001020.csv",
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261129_194754.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261129_113624.csv",
     "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261129_060519.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261129_024753.csv",
-    "mode": "MAIN"
   },
   {
     "file": "coolpc_20261129_000700.csv",
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261128_193722.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261128_123858.csv",
     "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261128_072021.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261128_035228.csv",
-    "mode": "MAIN"
   },
   {
     "file": "coolpc_20261128_012444.csv",
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261127_200114.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261127_125337.csv",
     "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261127_074048.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261127_040400.csv",
-    "mode": "MAIN"
   },
   {
     "file": "coolpc_20261127_014023.csv",
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261126_201607.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261126_125059.csv",
     "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261126_073236.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261126_042554.csv",
-    "mode": "MAIN"
   },
   {
     "file": "coolpc_20261126_015528.csv",
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261125_204005.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261125_131934.csv",
     "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261125_074951.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261125_050400.csv",
-    "mode": "MAIN"
   },
   {
     "file": "coolpc_20261125_024949.csv",
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261124_213158.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261124_145237.csv",
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261124_100559.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261124_063128.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261124_031030.csv",
     "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261123_201619.csv",
-    "mode": "MAIN"
   },
   {
     "file": "coolpc_20261123_113816.csv",
@@ -564,19 +476,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261123_022405.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261122_231316.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261122_190739.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261122_105615.csv",
     "mode": "ALL"
   },
   {
@@ -584,116 +484,44 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261122_015557.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261121_231622.csv",
     "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261121_185328.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261121_115214.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261121_061200.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261121_030138.csv",
-    "mode": "MAIN"
   },
   {
     "file": "coolpc_20261121_000329.csv",
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261120_192350.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261120_115513.csv",
     "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261120_063757.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261120_032658.csv",
-    "mode": "MAIN"
   },
   {
     "file": "coolpc_20261120_003002.csv",
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261119_192906.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261119_120256.csv",
     "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261119_063205.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261119_032103.csv",
-    "mode": "MAIN"
   },
   {
     "file": "coolpc_20261119_002300.csv",
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261118_192953.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261118_120547.csv",
     "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261118_065012.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261118_034415.csv",
-    "mode": "MAIN"
   },
   {
     "file": "coolpc_20261118_005017.csv",
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261117_194151.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261117_130008.csv",
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261117_074209.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261117_045450.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261117_005650.csv",
     "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261116_185948.csv",
-    "mode": "MAIN"
   },
   {
     "file": "coolpc_20261116_103931.csv",
@@ -704,19 +532,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261116_013855.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261115_224130.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261115_184200.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261115_102929.csv",
     "mode": "ALL"
   },
   {
@@ -724,19 +540,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261115_005708.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261114_220443.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261114_181038.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261114_105905.csv",
     "mode": "ALL"
   },
   {
@@ -744,19 +548,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261114_022843.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261113_231812.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261113_185032.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261113_111941.csv",
     "mode": "ALL"
   },
   {
@@ -764,19 +556,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261113_024656.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261112_235551.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261112_185506.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261112_114244.csv",
     "mode": "ALL"
   },
   {
@@ -784,23 +564,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261112_023343.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261111_230458.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261111_213957.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261111_184503.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261111_103923.csv",
     "mode": "ALL"
   },
   {
@@ -808,36 +572,12 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261111_023453.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261110_233144.csv",
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261110_190030.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261110_123315.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261110_074449.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261110_052255.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261110_012410.csv",
     "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261109_192018.csv",
-    "mode": "MAIN"
   },
   {
     "file": "coolpc_20261109_103110.csv",
@@ -848,19 +588,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261109_005922.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261108_221508.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261108_181059.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261108_101401.csv",
     "mode": "ALL"
   },
   {
@@ -868,19 +596,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261108_004757.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261107_215527.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261107_175631.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261107_103841.csv",
     "mode": "ALL"
   },
   {
@@ -888,19 +604,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261107_015308.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261106_225728.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261106_184307.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261106_111928.csv",
     "mode": "ALL"
   },
   {
@@ -908,23 +612,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261106_032220.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261106_023912.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261105_232315.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261105_184425.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261105_112209.csv",
     "mode": "ALL"
   },
   {
@@ -932,19 +620,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261105_023334.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261104_232042.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261104_184557.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261104_105759.csv",
     "mode": "ALL"
   },
   {
@@ -952,36 +628,12 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261104_022130.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261103_230101.csv",
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261103_184346.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261103_115315.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261103_070344.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261103_044251.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261103_005930.csv",
     "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261102_185352.csv",
-    "mode": "MAIN"
   },
   {
     "file": "coolpc_20261102_101605.csv",
@@ -992,19 +644,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261102_010406.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261101_221350.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261101_182031.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261101_100138.csv",
     "mode": "ALL"
   },
   {
@@ -1012,19 +652,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261101_000018.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261031_213510.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261031_173055.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261031_101210.csv",
     "mode": "ALL"
   },
   {
@@ -1032,19 +660,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261031_005854.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261030_220146.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261030_175424.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261030_102913.csv",
     "mode": "ALL"
   },
   {
@@ -1052,19 +668,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261030_012238.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261029_220958.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261029_174921.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261029_101542.csv",
     "mode": "ALL"
   },
   {
@@ -1072,19 +676,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261029_010532.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261028_215750.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261028_173300.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261028_100513.csv",
     "mode": "ALL"
   },
   {
@@ -1092,19 +684,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261028_002422.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261027_210815.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261027_165251.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261027_095649.csv",
     "mode": "ALL"
   },
   {
@@ -1112,19 +692,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261027_011533.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261026_220930.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261026_164657.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261026_090432.csv",
     "mode": "ALL"
   },
   {
@@ -1132,19 +700,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261025_225528.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261025_203135.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261025_161909.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261025_085755.csv",
     "mode": "ALL"
   },
   {
@@ -1152,19 +708,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261024_222445.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261024_195741.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261024_160218.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261024_092745.csv",
     "mode": "ALL"
   },
   {
@@ -1172,19 +716,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261023_234152.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261023_203435.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261023_162703.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261023_092153.csv",
     "mode": "ALL"
   },
   {
@@ -1192,19 +724,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261022_235059.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261022_205506.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261022_163040.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261022_092336.csv",
     "mode": "ALL"
   },
   {
@@ -1212,19 +732,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261021_235421.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261021_205244.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261021_162814.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261021_092531.csv",
     "mode": "ALL"
   },
   {
@@ -1232,19 +740,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261020_233638.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261020_204021.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261020_162516.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261020_093958.csv",
     "mode": "ALL"
   },
   {
@@ -1252,19 +748,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261020_012454.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261019_223636.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261019_164431.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261019_090016.csv",
     "mode": "ALL"
   },
   {
@@ -1272,19 +756,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261018_222803.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261018_200132.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261018_155730.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261018_084737.csv",
     "mode": "ALL"
   },
   {
@@ -1292,19 +764,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261017_220825.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261017_193306.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261017_154201.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261017_091235.csv",
     "mode": "ALL"
   },
   {
@@ -1312,19 +772,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261016_231959.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261016_201851.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261016_160428.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261016_090654.csv",
     "mode": "ALL"
   },
   {
@@ -1332,19 +780,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261015_233322.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261015_203635.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261015_161120.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261015_092103.csv",
     "mode": "ALL"
   },
   {
@@ -1352,19 +788,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261014_234659.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261014_204935.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261014_163614.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261014_094443.csv",
     "mode": "ALL"
   },
   {
@@ -1372,36 +796,12 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261014_020616.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261013_225743.csv",
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261013_182552.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261013_112702.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261013_062746.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261013_041342.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261013_004048.csv",
     "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261012_183808.csv",
-    "mode": "MAIN"
   },
   {
     "file": "coolpc_20261012_101249.csv",
@@ -1412,19 +812,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261012_003642.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261011_215706.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261011_175427.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261011_094522.csv",
     "mode": "ALL"
   },
   {
@@ -1432,19 +820,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261011_001031.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261010_213429.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261010_174334.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261010_101315.csv",
     "mode": "ALL"
   },
   {
@@ -1452,19 +828,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261010_012417.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261009_221910.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261009_182419.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261009_105234.csv",
     "mode": "ALL"
   },
   {
@@ -1472,19 +836,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261009_014937.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261008_223159.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261008_182549.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261008_103735.csv",
     "mode": "ALL"
   },
   {
@@ -1492,19 +844,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261008_014528.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261007_222633.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261007_180912.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261007_101202.csv",
     "mode": "ALL"
   },
   {
@@ -1512,19 +852,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261007_010817.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261006_220803.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261006_180722.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261006_105209.csv",
     "mode": "ALL"
   },
   {
@@ -1532,19 +860,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261006_033501.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261005_235513.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261005_181825.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261005_094644.csv",
     "mode": "ALL"
   },
   {
@@ -1552,27 +868,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261004_234532.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261004_210912.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261004_173806.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261004_114737.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261004_110702.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261004_102931.csv",
     "mode": "ALL"
   },
   {
@@ -1580,19 +876,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261003_230752.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261003_202759.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261003_170339.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261003_095039.csv",
     "mode": "ALL"
   },
   {
@@ -1600,19 +884,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261003_003510.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261002_214816.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261002_173918.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261002_100555.csv",
     "mode": "ALL"
   },
   {
@@ -1620,19 +892,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261002_012008.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20261001_222456.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20261001_180126.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20261001_095700.csv",
     "mode": "ALL"
   },
   {
@@ -1640,19 +900,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20261001_004632.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260930_213650.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260930_173523.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260930_095624.csv",
     "mode": "ALL"
   },
   {
@@ -1660,19 +908,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260930_005125.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260929_220003.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260929_174331.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260929_103225.csv",
     "mode": "ALL"
   },
   {
@@ -1680,19 +916,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260929_023354.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260928_232032.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260928_173857.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260928_093005.csv",
     "mode": "ALL"
   },
   {
@@ -1700,19 +924,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260927_233634.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260927_205707.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260927_170958.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260927_091609.csv",
     "mode": "ALL"
   },
   {
@@ -1720,19 +932,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260926_225645.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260926_201119.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260926_163045.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260926_092301.csv",
     "mode": "ALL"
   },
   {
@@ -1740,19 +940,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260925_234705.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260925_204322.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260925_164420.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260925_092026.csv",
     "mode": "ALL"
   },
   {
@@ -1760,19 +948,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260924_234715.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260924_204131.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260924_162154.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260924_091630.csv",
     "mode": "ALL"
   },
   {
@@ -1780,19 +956,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260923_232413.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260923_204406.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260923_162923.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260923_092209.csv",
     "mode": "ALL"
   },
   {
@@ -1800,19 +964,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260922_232844.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260922_203307.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260922_162723.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260922_093231.csv",
     "mode": "ALL"
   },
   {
@@ -1820,19 +972,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260922_005725.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260921_215919.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260921_165019.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260921_085740.csv",
     "mode": "ALL"
   },
   {
@@ -1840,19 +980,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260920_223851.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260920_201534.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260920_163016.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260920_085432.csv",
     "mode": "ALL"
   },
   {
@@ -1860,19 +988,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260919_221815.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260919_195422.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260919_155849.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260919_090439.csv",
     "mode": "ALL"
   },
   {
@@ -1880,19 +996,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260918_225416.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260918_201205.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260918_161018.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260918_091002.csv",
     "mode": "ALL"
   },
   {
@@ -1900,19 +1004,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260917_233017.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260917_203346.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260917_163450.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260917_091438.csv",
     "mode": "ALL"
   },
   {
@@ -1920,19 +1012,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260916_232334.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260916_203349.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260916_162950.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260916_091432.csv",
     "mode": "ALL"
   },
   {
@@ -1940,19 +1020,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260915_233113.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260915_203740.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260915_163555.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260915_091920.csv",
     "mode": "ALL"
   },
   {
@@ -1960,19 +1028,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260915_005523.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260914_215602.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260914_164849.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260914_085220.csv",
     "mode": "ALL"
   },
   {
@@ -1980,19 +1036,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260913_225329.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260913_204139.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260913_161358.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260913_084606.csv",
     "mode": "ALL"
   },
   {
@@ -2000,19 +1044,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260912_215930.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260912_193446.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260912_155137.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260912_085929.csv",
     "mode": "ALL"
   },
   {
@@ -2020,19 +1052,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260911_225649.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260911_201005.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260911_155906.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260911_085354.csv",
     "mode": "ALL"
   },
   {
@@ -2040,19 +1060,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260910_225644.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260910_201138.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260910_160314.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260910_085650.csv",
     "mode": "ALL"
   },
   {
@@ -2060,19 +1068,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260909_230428.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260909_201757.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260909_160352.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260909_090818.csv",
     "mode": "ALL"
   },
   {
@@ -2080,19 +1076,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260908_230207.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260908_200625.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260908_160002.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260908_090422.csv",
     "mode": "ALL"
   },
   {
@@ -2100,19 +1084,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260908_002258.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260907_212802.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260907_161202.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260907_084912.csv",
     "mode": "ALL"
   },
   {
@@ -2120,19 +1092,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260906_220545.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260906_193725.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260906_155021.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260906_084615.csv",
     "mode": "ALL"
   },
   {
@@ -2140,19 +1100,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260905_214934.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260905_191444.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260905_153605.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260905_084739.csv",
     "mode": "ALL"
   },
   {
@@ -2160,19 +1108,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260904_225401.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260904_200539.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260904_155449.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260904_085326.csv",
     "mode": "ALL"
   },
   {
@@ -2180,19 +1116,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260903_225726.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260903_200338.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260903_155836.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260903_090208.csv",
     "mode": "ALL"
   },
   {
@@ -2200,19 +1124,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260902_230241.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260902_200431.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260902_155055.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260902_085641.csv",
     "mode": "ALL"
   },
   {
@@ -2220,19 +1132,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260901_232646.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260901_203134.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260901_163341.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260901_094507.csv",
     "mode": "ALL"
   },
   {
@@ -2240,19 +1140,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260901_015821.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260831_230206.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260831_173741.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260831_091829.csv",
     "mode": "ALL"
   },
   {
@@ -2260,19 +1148,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260830_231821.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260830_204838.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260830_170855.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260830_091118.csv",
     "mode": "ALL"
   },
   {
@@ -2280,88 +1156,32 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260829_233409.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260829_210818.csv",
     "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260829_175829.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260829_120540.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260829_075932.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260829_052048.csv",
-    "mode": "MAIN"
   },
   {
     "file": "coolpc_20260829_032354.csv",
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260828_231556.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260828_145037.csv",
     "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260828_082123.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260828_045807.csv",
-    "mode": "MAIN"
   },
   {
     "file": "coolpc_20260828_021519.csv",
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260827_220505.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260827_122734.csv",
     "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260827_064530.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260827_063305.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260827_055639.csv",
-    "mode": "MAIN"
   },
   {
     "file": "coolpc_20260827_002359.csv",
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260826_193650.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260826_155450.csv",
     "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260826_115912.csv",
-    "mode": "MAIN"
   },
   {
     "file": "coolpc_20260826_073008.csv",
@@ -2372,36 +1192,12 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260825_193514.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260825_155333.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260825_115503.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260825_072718.csv",
     "mode": "ALL"
   },
   {
     "file": "coolpc_20260824_234828.csv",
     "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260824_193608.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260824_160154.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260824_120126.csv",
-    "mode": "MAIN"
   },
   {
     "file": "coolpc_20260824_072705.csv",
@@ -2412,36 +1208,12 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260823_192724.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260823_154245.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260823_115700.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260823_072635.csv",
     "mode": "ALL"
   },
   {
     "file": "coolpc_20260822_232832.csv",
     "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260822_192729.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260822_153939.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260822_115133.csv",
-    "mode": "MAIN"
   },
   {
     "file": "coolpc_20260822_072929.csv",
@@ -2452,36 +1224,12 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260821_193239.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260821_155230.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260821_115632.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260821_073112.csv",
     "mode": "ALL"
   },
   {
     "file": "coolpc_20260820_234034.csv",
     "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260820_193429.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260820_155130.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260820_115401.csv",
-    "mode": "MAIN"
   },
   {
     "file": "coolpc_20260820_072802.csv",
@@ -2492,36 +1240,12 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260819_193250.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260819_154923.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260819_115411.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260819_072756.csv",
     "mode": "ALL"
   },
   {
     "file": "coolpc_20260818_233850.csv",
     "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260818_193230.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260818_154902.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260818_115332.csv",
-    "mode": "MAIN"
   },
   {
     "file": "coolpc_20260818_072819.csv",
@@ -2532,36 +1256,12 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260817_193316.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260817_155808.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260817_115743.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260817_072616.csv",
     "mode": "ALL"
   },
   {
     "file": "coolpc_20260816_232900.csv",
     "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260816_192715.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260816_153952.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260816_115526.csv",
-    "mode": "MAIN"
   },
   {
     "file": "coolpc_20260816_072543.csv",
@@ -2572,18 +1272,6 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260815_192719.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260815_153824.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260815_114932.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260815_072734.csv",
     "mode": "ALL"
   },
@@ -2592,39 +1280,11 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260814_195139.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260814_162409.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260814_125742.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260814_074937.csv",
-    "mode": "ALL"
-  },
-  {
     "file": "coolpc_20260814_000354.csv",
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260813_195410.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260813_164001.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260813_130018.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260813_074958.csv",
     "mode": "ALL"
   },
   {
@@ -2632,19 +1292,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260812_195342.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260812_163640.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260812_125552.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260812_075010.csv",
     "mode": "ALL"
   },
   {
@@ -2652,19 +1300,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260811_195053.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260811_161331.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260811_123603.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260811_074042.csv",
     "mode": "ALL"
   },
   {
@@ -2672,16 +1308,8 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260810_195429.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260810_164805.csv",
     "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260810_124822.csv",
-    "mode": "MAIN"
   },
   {
     "file": "coolpc_20260810_073709.csv",
@@ -2692,18 +1320,6 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260809_193706.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260809_155726.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260809_123245.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260809_073513.csv",
     "mode": "ALL"
   },
@@ -2712,39 +1328,11 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260808_193600.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260808_155533.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260808_121730.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260808_073903.csv",
-    "mode": "ALL"
-  },
-  {
     "file": "coolpc_20260808_000128.csv",
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260807_195115.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260807_161934.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260807_130007.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260807_094244.csv",
     "mode": "ALL"
   },
   {
@@ -2752,19 +1340,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260806_210044.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260806_174716.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260806_140228.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260806_080420.csv",
     "mode": "ALL"
   },
   {
@@ -2772,19 +1348,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260805_205920.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260805_174400.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260805_135239.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260805_081013.csv",
     "mode": "ALL"
   },
   {
@@ -2792,19 +1356,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260804_210615.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260804_174546.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260804_140155.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260804_081240.csv",
     "mode": "ALL"
   },
   {
@@ -2812,19 +1364,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260803_214524.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260803_185022.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260803_143145.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260803_080323.csv",
     "mode": "ALL"
   },
   {
@@ -2832,19 +1372,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260802_201016.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260802_171735.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260802_140940.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260802_080229.csv",
     "mode": "ALL"
   },
   {
@@ -2852,19 +1380,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260801_200706.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260801_171615.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260801_140620.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260801_080530.csv",
     "mode": "ALL"
   },
   {
@@ -2872,19 +1388,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260731_210227.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260731_175102.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260731_142021.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260731_080914.csv",
     "mode": "ALL"
   },
   {
@@ -2892,19 +1396,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260730_204919.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260730_173653.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260730_135102.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260730_080422.csv",
     "mode": "ALL"
   },
   {
@@ -2912,19 +1404,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260729_210514.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260729_174554.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260729_140519.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260729_080302.csv",
     "mode": "ALL"
   },
   {
@@ -2932,19 +1412,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260728_205800.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260728_174257.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260728_135447.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260728_080702.csv",
     "mode": "ALL"
   },
   {
@@ -2952,19 +1420,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260727_214239.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260727_184943.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260727_143739.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260727_080613.csv",
     "mode": "ALL"
   },
   {
@@ -2972,19 +1428,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260726_201025.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260726_172137.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260726_141239.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260726_080544.csv",
     "mode": "ALL"
   },
   {
@@ -2992,19 +1436,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260725_200636.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260725_170820.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260725_134911.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260725_081013.csv",
     "mode": "ALL"
   },
   {
@@ -3012,19 +1444,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260724_202411.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260724_172832.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260724_140223.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260724_080524.csv",
     "mode": "ALL"
   },
   {
@@ -3032,19 +1452,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260723_204514.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260723_173134.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260723_140808.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260723_080647.csv",
     "mode": "ALL"
   },
   {
@@ -3052,19 +1460,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260722_204347.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260722_173437.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260722_140243.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260722_075913.csv",
     "mode": "ALL"
   },
   {
@@ -3072,19 +1468,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260721_204135.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260721_173419.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260721_140345.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260721_080222.csv",
     "mode": "ALL"
   },
   {
@@ -3092,19 +1476,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260720_211128.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260720_181932.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260720_142339.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260720_080304.csv",
     "mode": "ALL"
   },
   {
@@ -3112,19 +1484,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260719_200322.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260719_171240.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260719_140534.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260719_075903.csv",
     "mode": "ALL"
   },
   {
@@ -3132,19 +1492,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260718_195859.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260718_165629.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260718_133410.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260718_075720.csv",
     "mode": "ALL"
   },
   {
@@ -3152,19 +1500,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260717_201654.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260717_171844.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260717_134835.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260717_080337.csv",
     "mode": "ALL"
   },
   {
@@ -3172,19 +1508,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260716_202532.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260716_172329.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260716_134730.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260716_080421.csv",
     "mode": "ALL"
   },
   {
@@ -3192,19 +1516,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260715_202039.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260715_171909.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260715_133944.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260715_075759.csv",
     "mode": "ALL"
   },
   {
@@ -3212,19 +1524,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260714_201948.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260714_171435.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260714_133828.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260714_075818.csv",
     "mode": "ALL"
   },
   {
@@ -3232,19 +1532,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260713_212810.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260713_183420.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260713_142740.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260713_080106.csv",
     "mode": "ALL"
   },
   {
@@ -3252,19 +1540,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260712_200418.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260712_171010.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260712_141053.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260712_080217.csv",
     "mode": "ALL"
   },
   {
@@ -3272,35 +1548,15 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260711_195908.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260711_165628.csv",
     "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260711_134725.csv",
-    "mode": "MAIN"
   },
   {
     "file": "coolpc_20260711_010313.csv",
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260710_211709.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260710_182835.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260710_145240.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260710_081210.csv",
     "mode": "ALL"
   },
   {
@@ -3308,19 +1564,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260709_215220.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260709_183000.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260709_145207.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260709_081741.csv",
     "mode": "ALL"
   },
   {
@@ -3328,19 +1572,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260708_204721.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260708_173142.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260708_140450.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260708_080433.csv",
     "mode": "ALL"
   },
   {
@@ -3348,19 +1580,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260707_212412.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260707_183046.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260707_145334.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260707_081553.csv",
     "mode": "ALL"
   },
   {
@@ -3368,19 +1588,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260706_223156.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260706_194249.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260706_152030.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260706_081343.csv",
     "mode": "ALL"
   },
   {
@@ -3388,19 +1596,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260705_202227.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260705_174558.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260705_144830.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260705_080650.csv",
     "mode": "ALL"
   },
   {
@@ -3408,19 +1604,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260704_201209.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260704_172927.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260704_142649.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260704_081150.csv",
     "mode": "ALL"
   },
   {
@@ -3428,19 +1612,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260703_210142.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260703_180946.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260703_143856.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260703_081344.csv",
     "mode": "ALL"
   },
   {
@@ -3448,19 +1620,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260702_210245.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260702_181400.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260702_144822.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260702_081530.csv",
     "mode": "ALL"
   },
   {
@@ -3468,19 +1628,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260701_213810.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260701_184806.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260701_151827.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260701_081452.csv",
     "mode": "ALL"
   },
   {
@@ -3488,19 +1636,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260630_211127.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260630_183504.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260630_150128.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260630_081239.csv",
     "mode": "ALL"
   },
   {
@@ -3508,19 +1644,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260629_225047.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260629_200633.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260629_162246.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260629_081451.csv",
     "mode": "ALL"
   },
   {
@@ -3528,19 +1652,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260628_201933.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260628_180732.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260628_150825.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260628_080909.csv",
     "mode": "ALL"
   },
   {
@@ -3548,19 +1660,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260627_201330.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260627_173322.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260627_143500.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260627_081525.csv",
     "mode": "ALL"
   },
   {
@@ -3568,19 +1668,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260626_211805.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260626_182716.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260626_150047.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260626_081638.csv",
     "mode": "ALL"
   },
   {
@@ -3588,19 +1676,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260625_212339.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260625_181951.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260625_145439.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260625_081841.csv",
     "mode": "ALL"
   },
   {
@@ -3608,19 +1684,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260624_212628.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260624_182709.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260624_145503.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260624_080416.csv",
     "mode": "ALL"
   },
   {
@@ -3628,19 +1692,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260623_214459.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260623_184000.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260623_145724.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260623_081536.csv",
     "mode": "ALL"
   },
   {
@@ -3648,19 +1700,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260622_235822.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260622_210233.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260622_171831.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260622_081807.csv",
     "mode": "ALL"
   },
   {
@@ -3668,19 +1708,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260621_211459.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260621_184043.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260621_160700.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260621_081547.csv",
     "mode": "ALL"
   },
   {
@@ -3688,19 +1716,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260620_205534.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260620_181244.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260620_150620.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260620_081607.csv",
     "mode": "ALL"
   },
   {
@@ -3708,19 +1724,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260619_221808.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260619_194022.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260619_163833.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260619_094709.csv",
     "mode": "ALL"
   },
   {
@@ -3728,19 +1732,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260618_221643.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260618_191517.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260618_161715.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260618_082101.csv",
     "mode": "ALL"
   },
   {
@@ -3748,19 +1740,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260617_223104.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260617_195629.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260617_163448.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260617_082303.csv",
     "mode": "ALL"
   },
   {
@@ -3768,19 +1748,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260617_000152.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260616_201938.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260616_165252.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260616_094315.csv",
     "mode": "ALL"
   },
   {
@@ -3788,19 +1756,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260616_002041.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260615_212434.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260615_173133.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260615_081921.csv",
     "mode": "ALL"
   },
   {
@@ -3808,19 +1764,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260614_210117.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260614_183101.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260614_155445.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260614_081535.csv",
     "mode": "ALL"
   },
   {
@@ -3828,19 +1772,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260613_205453.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260613_180649.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260613_150402.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260613_082259.csv",
     "mode": "ALL"
   },
   {
@@ -3848,19 +1780,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260612_221257.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260612_190712.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260612_155933.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260612_082210.csv",
     "mode": "ALL"
   },
   {
@@ -3868,19 +1788,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260611_224841.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260611_194457.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260611_161139.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260611_082244.csv",
     "mode": "ALL"
   },
   {
@@ -3888,19 +1796,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260610_222717.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260610_190203.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260610_151523.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260610_082006.csv",
     "mode": "ALL"
   },
   {
@@ -3908,19 +1804,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260609_214646.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260609_183820.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260609_145610.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260609_081039.csv",
     "mode": "ALL"
   },
   {
@@ -3928,19 +1812,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260608_230417.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260608_200637.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260608_161946.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260608_081709.csv",
     "mode": "ALL"
   },
   {
@@ -3948,19 +1820,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260607_202417.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260607_180924.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260607_151153.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260607_081200.csv",
     "mode": "ALL"
   },
   {
@@ -3968,19 +1828,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260606_201130.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260606_172957.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260606_143547.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260606_081515.csv",
     "mode": "ALL"
   },
   {
@@ -3988,19 +1836,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260605_215512.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260605_185351.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260605_151541.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260605_081543.csv",
     "mode": "ALL"
   },
   {
@@ -4008,19 +1844,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260604_220906.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260604_184310.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260604_155825.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260604_094555.csv",
     "mode": "ALL"
   },
   {
@@ -4028,19 +1852,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260603_235106.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260603_200429.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260603_162600.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260603_094339.csv",
     "mode": "ALL"
   },
   {
@@ -4048,19 +1860,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260602_230057.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260602_192455.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260602_160306.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260602_081927.csv",
     "mode": "ALL"
   },
   {
@@ -4068,19 +1868,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260602_004450.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260601_204725.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260601_164244.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260601_081132.csv",
     "mode": "ALL"
   },
   {
@@ -4088,19 +1876,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260531_201640.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260531_175023.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260531_150324.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260531_080700.csv",
     "mode": "ALL"
   },
   {
@@ -4108,19 +1884,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260530_200918.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260530_172451.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260530_142907.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260530_081421.csv",
     "mode": "ALL"
   },
   {
@@ -4128,19 +1892,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260529_221355.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260529_185313.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260529_150043.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260529_081546.csv",
     "mode": "ALL"
   },
   {
@@ -4148,19 +1900,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260528_224246.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260528_190138.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260528_150059.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260528_080446.csv",
     "mode": "ALL"
   },
   {
@@ -4168,32 +1908,12 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260527_223157.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260527_190038.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260527_151208.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260527_081503.csv",
     "mode": "ALL"
   },
   {
     "file": "coolpc_20260527_020522.csv",
     "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260526_220912.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260526_145355.csv",
-    "mode": "MAIN"
   },
   {
     "file": "coolpc_20260526_081218.csv",
@@ -4204,19 +1924,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260525_221530.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260525_191612.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260525_152144.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260525_080658.csv",
     "mode": "ALL"
   },
   {
@@ -4224,19 +1932,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260524_200605.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260524_172500.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260524_144407.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260524_080300.csv",
     "mode": "ALL"
   },
   {
@@ -4244,19 +1940,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260523_200328.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260523_170919.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260523_141739.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260523_081232.csv",
     "mode": "ALL"
   },
   {
@@ -4264,23 +1948,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260522_213504.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260522_182804.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260522_161917.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260522_145540.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260522_081111.csv",
     "mode": "ALL"
   },
   {
@@ -4288,35 +1956,15 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260521_221713.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260521_184800.csv",
     "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260521_145917.csv",
-    "mode": "MAIN"
   },
   {
     "file": "coolpc_20260521_015602.csv",
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260520_214437.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260520_182829.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260520_145511.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260520_081346.csv",
     "mode": "ALL"
   },
   {
@@ -4324,19 +1972,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260519_215726.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260519_184112.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260519_145456.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260519_081421.csv",
     "mode": "ALL"
   },
   {
@@ -4344,19 +1980,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260518_223658.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260518_191147.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260518_150337.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260518_080310.csv",
     "mode": "ALL"
   },
   {
@@ -4364,19 +1988,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260517_200336.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260517_171051.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260517_142851.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260517_075934.csv",
     "mode": "ALL"
   },
   {
@@ -4384,19 +1996,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260516_195912.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260516_165711.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260516_140541.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260516_075910.csv",
     "mode": "ALL"
   },
   {
@@ -4404,19 +2004,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260515_210029.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260515_175131.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260515_143851.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260515_080226.csv",
     "mode": "ALL"
   },
   {
@@ -4424,19 +2012,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260514_205911.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260514_173905.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260514_142946.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260514_080935.csv",
     "mode": "ALL"
   },
   {
@@ -4444,19 +2020,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260513_212347.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260513_175037.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260513_143129.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260513_080702.csv",
     "mode": "ALL"
   },
   {
@@ -4464,19 +2028,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260512_210937.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260512_174807.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260512_142018.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260512_080432.csv",
     "mode": "ALL"
   },
   {
@@ -4484,19 +2036,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260511_215039.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260511_184256.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260511_144754.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260511_075926.csv",
     "mode": "ALL"
   },
   {
@@ -4504,16 +2044,8 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260510_195853.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260510_170051.csv",
     "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260510_141805.csv",
-    "mode": "MAIN"
   },
   {
     "file": "coolpc_20260510_075629.csv",
@@ -4524,39 +2056,11 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260509_195615.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260509_164856.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260509_135315.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260509_080153.csv",
-    "mode": "ALL"
-  },
-  {
     "file": "coolpc_20260509_002228.csv",
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260508_201529.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260508_164611.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260508_133503.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260508_080005.csv",
     "mode": "ALL"
   },
   {
@@ -4564,19 +2068,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260507_210128.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260507_174405.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260507_141649.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260507_075708.csv",
     "mode": "ALL"
   },
   {
@@ -4584,19 +2076,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260506_205940.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260506_173513.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260506_141132.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260506_075609.csv",
     "mode": "ALL"
   },
   {
@@ -4604,19 +2084,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260505_200925.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260505_171735.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260505_134914.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260505_080047.csv",
     "mode": "ALL"
   },
   {
@@ -4624,16 +2092,8 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260504_202353.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260504_173008.csv",
     "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260504_142011.csv",
-    "mode": "MAIN"
   },
   {
     "file": "coolpc_20260504_075630.csv",
@@ -4644,18 +2104,6 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260503_195257.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260503_165432.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260503_141040.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260503_075409.csv",
     "mode": "ALL"
   },
@@ -4664,39 +2112,11 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260502_195352.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260502_164235.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260502_134316.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260502_075713.csv",
-    "mode": "ALL"
-  },
-  {
     "file": "coolpc_20260502_000311.csv",
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260501_200339.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260501_170635.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260501_142123.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260501_075730.csv",
     "mode": "ALL"
   },
   {
@@ -4704,19 +2124,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260430_201946.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260430_172348.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260430_141040.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260430_080137.csv",
     "mode": "ALL"
   },
   {
@@ -4724,19 +2132,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260429_202136.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260429_172108.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260429_140704.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260429_080026.csv",
     "mode": "ALL"
   },
   {
@@ -4744,19 +2140,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260428_202703.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260428_173226.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260428_141248.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260428_075845.csv",
     "mode": "ALL"
   },
   {
@@ -4764,16 +2148,8 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260427_202257.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260427_172821.csv",
     "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260427_140853.csv",
-    "mode": "MAIN"
   },
   {
     "file": "coolpc_20260427_074954.csv",
@@ -4784,18 +2160,6 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260426_194825.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260426_162152.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260426_134556.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260426_074842.csv",
     "mode": "ALL"
   },
@@ -4804,39 +2168,11 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260425_194724.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260425_161053.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260425_132117.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260425_074932.csv",
-    "mode": "ALL"
-  },
-  {
     "file": "coolpc_20260425_001004.csv",
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260424_200217.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260424_170742.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260424_134233.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260424_075450.csv",
     "mode": "ALL"
   },
   {
@@ -4844,19 +2180,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260423_200450.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260423_170115.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260423_133753.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260423_110436.csv",
     "mode": "ALL"
   },
   {
@@ -4864,19 +2188,7 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260422_200453.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260422_165518.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260422_133253.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260422_074159.csv",
     "mode": "ALL"
   },
   {
@@ -4884,16 +2196,8 @@
     "mode": "ALL"
   },
   {
-    "file": "coolpc_20260421_200534.csv",
-    "mode": "MAIN"
-  },
-  {
     "file": "coolpc_20260421_165928.csv",
     "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260421_133415.csv",
-    "mode": "MAIN"
   },
   {
     "file": "coolpc_20260421_075239.csv",
@@ -4902,18 +2206,6 @@
   {
     "file": "coolpc_20260420_225812.csv",
     "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260420_193954.csv",
-    "mode": "MAIN"
-  },
-  {
-    "file": "coolpc_20260420_171702.csv",
-    "mode": "ALL"
-  },
-  {
-    "file": "coolpc_20260420_141511.csv",
-    "mode": "MAIN"
   },
   {
     "file": "coolpc_20260420_122603.csv",
