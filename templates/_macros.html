@@ -1,0 +1,33 @@
+{% macro logo() %}
+<svg class="logo" viewBox="0 0 18 18" aria-hidden="true"><path d="M1.5 6.5v10M6.5 3v13.5M11.5 9.5v7M16.5 1.5v15"/></svg>
+{% endmacro %}
+
+{% macro chevron(dir='right') %}
+<svg class="chevron chevron-{{ dir }}" viewBox="0 0 12 12" aria-hidden="true"><path d="m4 1.5 4.5 4.5L4 10.5"/></svg>
+{% endmacro %}
+
+{% macro art(slug) %}
+<svg class="art" aria-hidden="true"><use href="#art-{{ slug }}"/></svg>
+{% endmacro %}
+
+{% macro product(p) %}
+{% set n = p.name|split_name %}
+<th scope="row" class="name">{{ n.model }}
+  {%- for tag in n.tags + (p.remark.split('/') if p.remark else []) %} <span class="chip">{{ tag }}</span>{% endfor %}</th>
+{% endmacro %}
+
+{% macro spec(p) %}
+<td class="meta">{{ (p.name|split_name).spec }}</td>
+{% endmacro %}
+
+{% macro change(p) %}
+<td class="change {{ p.status }}">
+  {%- if p.status in ('up', 'down') %}<del>${{ '{:,}'.format(p.prev_price) }}</del> <span>{{ p.diff|signed_money }}</span>
+  {%- if p.pct is not none %} <span>{{ p.pct|signed_pct }}</span>{% endif %}{% endif -%}
+</td>
+{% endmacro %}
+
+{% macro changes(c) %}
+{%- if c.up %} <span class="up">{{ c.up }} 項漲價</span>{% endif %}
+{%- if c.down %} <span class="down">{{ c.down }} 項降價</span>{% endif %}
+{% endmacro %}

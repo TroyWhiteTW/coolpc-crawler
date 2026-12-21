@@ -9,6 +9,7 @@ Static site generator: reads the two latest CSV snapshots and emits crawlable HT
 """
 import csv
 import json
+import math
 import re
 import shutil
 import statistics
@@ -18,7 +19,6 @@ from pathlib import Path
 from typing import Dict, List, Optional, Tuple
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
-from markupsafe import Markup, escape
 
 from crawler.models import (CATEGORY_BLURBS, CATEGORY_SHORT, CATEGORY_SLUGS,
                             PRIMARY_SLUGS)
@@ -30,7 +30,7 @@ OUTPUT_DIR = Path("output")
 TEMPLATE_DIR = Path("templates")
 
 # 首頁漲跌榜顯示筆數 Number of rows in the homepage movers tables
-TOP_N = 10
+TOP_N = 5
 # 首頁漲跌榜每個分類最多幾筆：同一次批次調價（如整批 Seagate 硬碟）常讓單一分類佔滿整張榜
 # Per-category cap on the homepage movers: one batch repricing (say, every Seagate drive)
 # would otherwise fill the whole table
@@ -50,9 +50,13 @@ TW_TZ = timezone(timedelta(hours=8))
 # Minimum age of the movers baseline: two same-day ALL snapshots rarely differ, so
 # compare against the previous day instead
 BASELINE_MIN_AGE = timedelta(hours=20)
-# 商品名稱開頭的 ｛型號｝，原價屋用全形括號，半形也一併接受
-# Leading ｛model｝ segment of a product name; CoolPC uses full-width braces, ASCII accepted too
-MODEL_RE = re.compile(r"^\s*[{｛]([^}｝]*)[}｝]\s*(.*)$", re.S)
+TAG_RE = re.compile(
+    r"\s*(?:【([^】{}｛｝]{1,24})】|〈([^〉{}｛｝]{1,24})〉|\[([^\]{}｛｝]{1,24})\]"
+    r"|\(([^){}｛｝]{1,24})\)|(限搭機|裝機價|任搭價|客訂))\s*")
+BODY_RE = re.compile(r"(.*?)[{｛](.*?)[}｝](.*)", re.S)
+HEAD_RE = re.compile(r"(?!\d{1,2}/)((?:\([^)]*\)|【[^】]*】|[^/(【])+)/(.+)", re.S)
+SLASH_RE = re.compile(r"(?<![\dA-Za-z])(\d{1,2}/\d{1,2})(?![\d.A-Za-z])|\s*/\s*")
+DENSE_BARS = 120
 # 子分類名稱結尾的括號註記，如螢幕的〈亮暗點保固視廠商保固條款而定〉
 # Trailing bracketed note on a subcategory name, e.g. the monitors' warranty disclaimer
 SUB_NOTE_RE = re.compile(r"\s*([〈《（(【『\[][^〈〉《》（）()【】『』\[\]]*[〉》）)】』\]])\s*$")
@@ -242,17 +246,130 @@ def _jsonld(data) -> str:
                 .replace("&", "\\u0026"))
 
 
-def _name_html(name: str) -> Markup:
-    """商品名稱開頭的 ｛型號｝ 加粗、其餘規格降為次要色，方便掃讀；與 docs/app.js 的 nameHtml() 一致。
-    Bold the leading ｛model｝ of a product name and mute the rest for scanning; matches
-    nameHtml() in docs/app.js."""
-    m = MODEL_RE.match(name or "")
-    if not m:
-        return escape(name or "")
-    html = Markup('<span class="model">%s</span>') % m.group(1)
-    if m.group(2):
-        html += Markup(' <span class="spec">%s</span>') % m.group(2)
-    return html
+def _split_name(name: str) -> Dict:
+    tags, rest = [], (name or "").strip()
+    while True:
+        m = TAG_RE.match(rest)
+        if not m or m.end() == len(rest):
+            break
+        tags.append(next(g for g in m.groups() if g))
+        rest = rest[m.end():]
+
+    body = BODY_RE.fullmatch(rest)
+    if body:
+        pre, mid, spec = (part.strip() for part in body.groups())
+        head = HEAD_RE.fullmatch(pre)
+        if head:
+            model, spec = head.group(1), "/".join(x for x in (head.group(2), mid, spec) if x)
+        else:
+            model = " ".join(x for x in (pre, mid) if x)
+    else:
+        rest = rest.lstrip("{｛")
+        head = HEAD_RE.fullmatch(rest)
+        model, spec = head.groups() if head else (rest, "")
+
+    if not model.strip():
+        return {"tags": tags, "model": name, "spec": ""}
+    return {"tags": tags, "model": model.strip(), "spec": SLASH_RE.sub(lambda m: m.group(1) or " / ", spec.strip(" /"))}
+
+
+def _signed_money(diff: int) -> str:
+    return "%s$%s" % ("+" if diff > 0 else "−", format(abs(diff), ","))
+
+
+def _signed_pct(pct: float) -> str:
+    return "%s%.1f%%" % ("+" if pct > 0 else "−", abs(pct))
+
+
+def _join_label(label: str, text: str) -> str:
+    return label + (" " if label[-1].isascii() else "") + text
+
+
+def _leading_category(rows: List[Dict]) -> Optional[Tuple[str, int]]:
+    if not rows:
+        return None
+    slug, n = Counter(r["slug"] for r in rows).most_common(1)[0]
+    return CATEGORY_SHORT.get(slug, slug), n
+
+
+def _headline(up: List[Dict], down: List[Dict]) -> Tuple[List[str], str]:
+    if not up and not down:
+        return ["價格沒有變動"], ""
+
+    def dominant(rows):
+        lead = _leading_category(rows)
+        return lead[0] if lead and lead[1] >= 3 and lead[1] * 2 >= len(rows) else None
+
+    a, b = dominant(down), dominant(up)
+    if a and b and a != b:
+        return [_join_label(a, "降了"), _join_label(b, "漲了")], "，"
+    if a and not up:
+        return [_join_label(a, "降了")], ""
+    if b and not down:
+        return [_join_label(b, "漲了")], ""
+    word = "調價了" if up and down else "降價了" if down else "漲價了"
+    return ["%d 項商品" % (len(up) + len(down)), word], ""
+
+
+def _lead_note(rows: List[Dict]) -> str:
+    lead = _leading_category(rows)
+    if not lead or lead[1] < 2:
+        return ""
+    short, n = lead
+    if n == len(rows):
+        return "全部是%s%s" % (" " if short[0].isascii() else "", short)
+    return "其中 %d 項是%s%s" % (n, " " if short[0].isascii() else "", short)
+
+
+def _chart(up: List[Dict], down: List[Dict]) -> Optional[Dict]:
+    ranked = sorted((r for r in up + down if r["pct"] is not None), key=lambda r: r["pct"])
+    if not ranked:
+        return None
+    n = len(ranked)
+    n_down = sum(1 for r in ranked if r["pct"] < 0)
+    share = min(n_down, n - n_down) / n
+    bars = [{
+        "status": "up" if r["pct"] > 0 else "down",
+        "size": round(abs(r["pct"]), 2),
+        "model": _split_name(r["name"])["model"],
+        "pct": _signed_pct(r["pct"]),
+    } for r in ranked]
+    max_down = max((b["size"] for b in bars if b["status"] == "down"), default=0)
+    max_up = max((b["size"] for b in bars if b["status"] == "up"), default=0)
+    flags = [name for name, on in (
+        ("dense", n > DENSE_BARS),
+        ("split-wide", n >= 24 and share >= 0.2),
+        ("split-narrow", n >= 24 and share >= 0.42),
+    ) if on]
+    return {
+        "bars": bars, "n": n, "flags": " ".join(flags),
+        "max_up": max_up, "max_down": max_down, "peak": max(max_up, max_down, 0.1),
+        "low": bars[0] if max_down else None, "high": bars[-1] if max_up else None,
+    }
+
+
+def _timeline(start: datetime, end: datetime) -> Dict:
+    days = max((end.date() - start.date()).days, 1)
+    first = start.date()
+
+    def ticks(limit):
+        step = math.ceil(days / limit)
+        return "".join("M%d 0V1" % d for d in range(0, days + 1, step))
+
+    months, cursor = [], first
+    while cursor <= end.date():
+        months.append(cursor)
+        cursor = (cursor.replace(day=1) + timedelta(days=32)).replace(day=1)
+    step = math.ceil(len(months) / 9)
+    labels = [{"pos": round((m - first).days / days * 100, 2), "text": "%d 月" % m.month}
+              for m in months[::step]]
+    picked = first + timedelta(days=round(days * 0.35))
+    return {
+        "days": days, "fine": ticks(260), "coarse": ticks(40), "labels": labels,
+        "from_pos": round((picked - first).days / days * 100, 2),
+        "from_text": "%d 月 %d 日" % (picked.month, picked.day),
+        "to_text": "%d 月 %d 日" % (end.month, end.day),
+    }
 
 
 def _pick_movers(rows: List[Dict], status: str) -> Tuple[List[Dict], List[Dict]]:
@@ -314,9 +431,6 @@ def _render_index(env, rows, meta, categories) -> str:
         "down": len(down),
         "new": sum(1 for r in rows if r["status"] == "new"),
         "removed": meta["removed"],
-        # 與比價工具一致：漲、跌、新增、下架都算異動 Same definition as the comparison tool
-        "changed": len(up) + len(down) + sum(1 for r in rows if r["status"] == "new")
-                   + meta["removed"],
     }
 
     dataset_desc = (
@@ -378,6 +492,7 @@ def _render_index(env, rows, meta, categories) -> str:
         },
     ]
 
+    headline, headline_sep = _headline(up, down)
     description = (
         "每日追蹤原價屋（CoolPC）%d 項電腦零組件報價，涵蓋 CPU、顯示卡、SSD、記憶體等 %d 個分類，"
         "提供歷史價格快照比對與漲跌查詢。開源、免費、每日自動更新。"
@@ -397,11 +512,16 @@ def _render_index(env, rows, meta, categories) -> str:
         nav_categories=categories,
         categories=categories,
         stats=stats,
+        shorts=CATEGORY_SHORT,
+        headline=headline,
+        headline_sep=headline_sep,
+        chart=_chart(up, down),
+        down_note=_lead_note(down),
+        up_note=_lead_note(up),
         top_down=top_down,
         down_rest=down_rest,
         top_up=top_up,
         up_rest=up_rest,
-        movers_per_category=MOVERS_PER_CATEGORY,
         faq=FAQ,
         jsonld=_jsonld({"@context": "https://schema.org", "@graph": graph}),
         **meta
@@ -425,15 +545,9 @@ def _render_category(env, cat, rows, meta, categories) -> str:
     for r in items:
         grouped.setdefault(r["subcategory"], []).append(r)
     sub_note = _common_sub_note(list(grouped))
-    # has_remark / has_change 讓樣板隱藏整欄空白的備註或較前次欄；label 是去掉共同註記的顯示名稱
-    # has_remark / has_change let the template hide an entirely empty remark or delta column;
-    # label is the display name with the shared note removed
     subcategories = [{
-        "name": k,
         "label": _strip_sub_note(k, sub_note),
         "products": v,
-        "has_remark": any(p["remark"] for p in v),
-        "has_change": any(p["status"] != "same" for p in v),
     } for k, v in grouped.items()]
 
     url = BASE_URL + "c/" + cat["slug"] + ".html"
@@ -491,6 +605,29 @@ def _render_category(env, cat, rows, meta, categories) -> str:
             "new": sum(1 for r in items if r["status"] == "new"),
         },
         jsonld=_jsonld({"@context": "https://schema.org", "@graph": graph}),
+        **meta
+    )
+
+
+def _render_compare(env, meta, categories) -> str:
+    order = PRIMARY_SLUGS + [s for s in CATEGORY_SLUGS.values() if s not in PRIMARY_SLUGS]
+    published = {c["slug"] for c in categories}
+    names = {slug: name for name, slug in CATEGORY_SLUGS.items()}
+    return env.get_template("compare.html").render(
+        page_title="歷史比價工具 — 任選兩個時間點比對原價屋價格 | CoolPC Price Tracker",
+        description="選擇任意兩個時間點的快照，比對原價屋（CoolPC）電腦零組件在該期間的漲跌幅度、"
+                    "新上架與下架情況。涵蓋 CPU、顯示卡、SSD、記憶體等全分類，開源免費。",
+        canonical=BASE_URL + "compare.html",
+        base_url=BASE_URL,
+        root="",
+        nav_active="compare",
+        nav_categories=categories,
+        category_data=[{
+            "name": names[slug],
+            "short": CATEGORY_SHORT.get(slug, names[slug]),
+            "slug": slug if slug in published else None,
+            "primary": slug in PRIMARY_SLUGS,
+        } for slug in order],
         **meta
     )
 
@@ -600,6 +737,7 @@ def build(args) -> None:
             "slug": slug,
             "short": CATEGORY_SHORT.get(slug, name),
             "blurb": CATEGORY_BLURBS.get(slug, name),
+            "primary": slug in PRIMARY_SLUGS,
             "count": counts[slug],
             "up": sum(1 for r in cat_rows if r["status"] == "up"),
             "down": sum(1 for r in cat_rows if r["status"] == "down"),
@@ -614,11 +752,13 @@ def build(args) -> None:
 
     meta = {
         "updated_iso": updated.isoformat(),
-        "updated_display": updated.strftime("%Y-%m-%d %H:%M"),
+        "updated_display": updated.strftime("%Y/%m/%d %H:%M"),
         "updated_date": updated.strftime("%Y-%m-%d"),
-        "compare_from_display": prev_ts.strftime("%Y-%m-%d %H:%M") if prev_ts else "—",
+        "compare_from_display": prev_ts.strftime("%Y/%m/%d %H:%M") if prev_ts else "—",
         "history_start": oldest.strftime("%Y-%m-%d"),
+        "history_start_text": "%d 年 %d 月 %d 日" % (oldest.year, oldest.month, oldest.day),
         "snapshot_count": len(history),
+        "timeline": _timeline(oldest, updated),
         "latest_file": latest_path.name,
         "removed": _count_removed(latest_raw, prev_raw),
     }
@@ -634,10 +774,13 @@ def build(args) -> None:
         trim_blocks=True,
         lstrip_blocks=True,
     )
-    env.filters["name_html"] = _name_html
+    env.filters.update(split_name=_split_name, signed_money=_signed_money,
+                       signed_pct=_signed_pct)
 
     (SITE_DIR / "index.html").write_text(
         _render_index(env, rows, meta, categories), encoding="utf-8")
+    (SITE_DIR / "compare.html").write_text(
+        _render_compare(env, meta, categories), encoding="utf-8")
     for cat in categories:
         (SITE_DIR / "c" / (cat["slug"] + ".html")).write_text(
             _render_category(env, cat, rows, meta, categories), encoding="utf-8")
@@ -647,7 +790,7 @@ def build(args) -> None:
     _write_legacy_redirect()
 
     # 複製既有前端資源 Copy existing frontend assets
-    for asset in ("compare.html", "app.js", "theme.js", "style.css", "pages.css", "pages.js",
+    for asset in ("app.js", "theme.js", "style.css", "pages.js",
                   "crawl_history.json", "og-image.png", "favicon.svg",
                   # Google Search Console 擁有權驗證檔，須永久保留 / GSC ownership file; must stay
                   "google3ab1c026866ab483.html"):

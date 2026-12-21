@@ -1,102 +1,145 @@
 {% extends "base.html" %}
+{% import "_macros.html" as ui %}
 {% block content %}
+{% include "_art.svg" %}
 
-<article class="page-intro">
-  <h1>原價屋價格追蹤</h1>
-  <p class="lede">
-    本站每日自動記錄<a href="https://www.coolpc.com.tw/evaluate.php" target="_blank" rel="noopener nofollow">原價屋（CoolPC）線上估價單</a>上的電腦零組件報價，
-    保留完整歷史快照，讓你查得到某張顯示卡、某顆 CPU 在過去某一天賣多少錢，以及最近漲了還是跌了。
+<section class="hero wrap">
+  <h1><span class="sr-only">原價屋價格追蹤：</span>
+    {%- for part in headline %}<span class="phrase">{{ part }}{% if headline_sep and not loop.last %}<span class="comma">{{ headline_sep }}</span>{% endif %}</span>{% endfor -%}
+  </h1>
+  <p class="lede">原價屋 {{ '{:,}'.format(stats.total) }} 項商品，每天記錄 5 次。<span class="phrase">漲了還是跌了，一眼就知道。</span></p>
+  <p class="actions">
+    {% if chart %}
+    <a class="btn" href="#movers">{{ '看降價商品' if top_down else '看漲價商品' }}</a>
+    {% else %}
+    <a class="btn" href="#categories">看各類價格</a>
+    {% endif %}
+    <a class="more" href="compare.html">比較任意兩天{{ ui.chevron() }}</a>
   </p>
-  <p>
-    最新一次記錄於 <time datetime="{{ updated_iso }}">{{ updated_display }}</time>，
-    共收錄 <strong>{{ stats.total }}</strong> 項商品，涵蓋 <strong>{{ categories|length }}</strong> 個分類。
-    與前一日快照（{{ compare_from_display }}）相比，
-    有 <strong>{{ stats.up }}</strong> 項漲價、<strong>{{ stats.down }}</strong> 項降價、
-    <strong>{{ stats.new }}</strong> 項新上架、<strong>{{ stats.removed }}</strong> 項下架。
-    價格單位為新台幣（TWD），資料自 {{ history_start }} 起累積，目前共 {{ snapshot_count }} 份快照，
-    可用<a href="{{ root }}compare.html">歷史比價工具</a>任選兩份比對。
-  </p>
-</article>
 
-<section class="stats-bar" aria-label="本次異動統計">
-  <div class="stat-card"><div class="stat-value">{{ stats.total }}</div><div class="stat-label">總商品數</div></div>
-  <div class="stat-card stat-changed"><div class="stat-value">{{ stats.changed }}</div><div class="stat-label">價格異動</div></div>
-  <div class="stat-card stat-up"><div class="stat-value">{{ stats.up }}</div><div class="stat-label">漲價</div></div>
-  <div class="stat-card stat-down"><div class="stat-value">{{ stats.down }}</div><div class="stat-label">降價</div></div>
-  <div class="stat-card stat-new"><div class="stat-value">{{ stats.new }}</div><div class="stat-label">新增</div></div>
-  <div class="stat-card stat-removed"><div class="stat-value">{{ stats.removed }}</div><div class="stat-label">下架</div></div>
+  {% if chart %}
+  <figure class="chart {{ chart.flags }}" style="--n:{{ chart.n }};--peak:{{ chart.peak }};--max-up:{{ chart.max_up }};--max-down:{{ chart.max_down }}">
+    <div class="plot">
+      {% if stats.down %}
+      <p class="sum sum-down"><strong>{{ stats.down }} 項降價</strong>{% if down_note %}<span>{{ down_note }}</span>{% endif %}</p>
+      {% endif %}
+      {% if stats.up %}
+      <p class="sum sum-up"><strong>{{ stats.up }} 項漲價</strong>{% if up_note %}<span>{{ up_note }}</span>{% endif %}</p>
+      {% endif %}
+      {% if chart.high %}
+      <p class="peak peak-up"><span>{{ chart.high.model }}</span> <b class="up">{{ chart.high.pct }}</b></p>
+      {% endif %}
+      <ol class="bars" role="img" aria-label="{{ stats.down }} 項降價與 {{ stats.up }} 項漲價的幅度分布">
+        {% for b in chart.bars %}
+        <li class="{{ b.status }}" style="--p:{{ b.size }}" data-tip="{{ b.model }}　{{ b.pct }}"></li>
+        {% endfor %}
+      </ol>
+      {% if chart.low %}
+      <p class="peak peak-down"><span>{{ chart.low.model }}</span> <b class="down">{{ chart.low.pct }}</b></p>
+      {% endif %}
+    </div>
+  </figure>
+  {% endif %}
+  <p class="caption">
+    {%- if chart %}<span class="phrase">一條代表一項商品，長度是漲跌幅度。</span>{% endif -%}
+    <span class="phrase">比較 <time>{{ compare_from_display }}</time> 與 <time datetime="{{ updated_iso }}">{{ updated_display }}</time> 兩份快照。</span>
+    {%- if stats.new or stats.removed %}<span class="phrase">另有 {{ stats.new }} 項新上架、{{ stats.removed }} 項下架。</span>{% endif -%}
+  </p>
 </section>
 
-{# 降價榜與漲價榜共用；每個分類最多列 movers_per_category 項，沒列出的依分類附上連結
-   Shared by the drop and rise tables; each category lists at most movers_per_category rows,
-   and the unlisted ones are summarised per category with links #}
-{% macro movers_section(rows, rest, label, pct_label) %}
-<section class="movers">
-  <h2>近期{{ label }}幅度最大的商品</h2>
-  <p class="section-note">比較 {{ compare_from_display }} 與 {{ updated_display }} 兩份快照，依{{ label }}幅度排序；同一分類最多列 {{ movers_per_category }} 項。</p>
-  <div class="table-scroll">
-    <table class="compare-table movers-table">
-      <caption class="sr-only">近期{{ label }}幅度最大的商品列表，含商品名稱、分類、前次價格、目前價格與{{ pct_label }}</caption>
-      <thead>
-        <tr>
-          <th scope="col" class="th-name">商品名稱</th>
-          <th scope="col" class="th-cat">分類</th>
-          <th scope="col" class="th-price">前次價格</th>
-          <th scope="col" class="th-price">目前價格</th>
-          <th scope="col" class="th-diff">價差</th>
-          <th scope="col" class="th-pct">{{ pct_label }}</th>
-        </tr>
-      </thead>
-      <tbody>
-        {% for p in rows %}
-        <tr>
-          <th scope="row" class="td-name">{{ p.name|name_html }}</th>
-          <td class="td-cat"><a href="{{ root }}c/{{ p.slug }}.html">{{ p.category }}</a></td>
-          <td class="td-price td-prev">${{ '{:,}'.format(p.prev_price) }}</td>
-          <td class="td-price td-cur">${{ '{:,}'.format(p.price) }}</td>
-          <td class="td-diff {{ p.status }}">{{ '+' if p.diff > 0 else '-' }}${{ '{:,}'.format(p.diff|abs) }}</td>
-          <td class="td-pct {{ p.status }}">{{ '+' if p.diff > 0 else '' }}{{ '%.1f'|format(p.pct) }}%</td>
-        </tr>
-        {% endfor %}
-      </tbody>
-    </table>
-  </div>
+{% macro movers_card(side, rows, rest, label) %}
+<section class="card movers-{{ side }}">
+  <h3>{{ label }}</h3>
+  <table class="rows">
+    <caption class="sr-only">{{ label }}幅度最大的商品</caption>
+    <thead><tr><th scope="col">商品</th><th scope="col">分類</th><th scope="col">目前價格</th><th scope="col">前次價格與漲跌</th></tr></thead>
+    <tbody>
+      {% for p in rows %}
+      <tr>
+        {{ ui.product(p) }}
+        <td class="meta"><a href="c/{{ p.slug }}.html">{{ shorts[p.slug] }}</a></td>
+        <td class="price">${{ '{:,}'.format(p.price) }}</td>
+        {{ ui.change(p) }}
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
   {% if rest %}
-  <p class="movers-rest">其餘{{ label }}商品：
-    {%- for c in rest %}<a href="{{ root }}c/{{ c.slug }}.html">{{ c.name }}</a> {{ c.count }} 項{% if not loop.last %}、{% endif %}{% endfor -%}
+  <p class="rest"><span>其餘</span>
+    {% for c in rest %}
+    <a class="more" href="c/{{ c.slug }}.html">{{ shorts[c.slug] }} {{ c.count }} 項{{ ui.chevron() }}</a>
+    {% endfor %}
   </p>
   {% endif %}
 </section>
 {% endmacro %}
 
-{% if top_down %}{{ movers_section(top_down, down_rest, '降價', '跌幅') }}{% endif %}
-{% if top_up %}{{ movers_section(top_up, up_rest, '漲價', '漲幅') }}{% endif %}
+{% if top_down or top_up %}
+<section class="band" id="movers">
+  <div class="wrap movers">
+    <h2>變動最大的，<span class="phrase">先看這幾項</span></h2>
+    {% if top_down and top_up %}
+    <fieldset class="segment">
+      <legend class="sr-only">切換降價或漲價</legend>
+      <label><input type="radio" name="movers" value="down" checked>降價 {{ stats.down }}</label>
+      <label><input type="radio" name="movers" value="up">漲價 {{ stats.up }}</label>
+    </fieldset>
+    {% endif %}
+    <div class="cards">
+      {% if top_down %}{{ movers_card('down', top_down, down_rest, '降價') }}{% endif %}
+      {% if top_up %}{{ movers_card('up', top_up, up_rest, '漲價') }}{% endif %}
+    </div>
+  </div>
+</section>
+{% endif %}
 
-<section class="cat-grid-section">
-  <h2>依分類瀏覽價格</h2>
-  <div class="cat-grid">
-    {% for c in categories %}
-    <a class="cat-card" href="{{ root }}c/{{ c.slug }}.html">
-      <h3>{{ c.name }}</h3>
-      <p class="cat-card-blurb">{{ c.blurb }}</p>
-      <p class="cat-card-meta">
-        <span>{{ c.count }} 項商品</span>
-        {% if c.up %}<span class="up">▲ {{ c.up }}</span>{% endif %}
-        {% if c.down %}<span class="down">▼ {{ c.down }}</span>{% endif %}
-      </p>
-    </a>
+<section class="wrap section" id="categories">
+  <h2>想看哪一類？</h2>
+  <ul class="tiles">
+    {% for c in categories if c.primary %}
+    <li><a class="tile" href="c/{{ c.slug }}.html" title="{{ c.blurb }}">
+      {{ ui.art(c.slug) }}
+      <strong>{{ c.short }}</strong>
+      <span class="count">{{ c.count }} 項{{ ui.changes(c) }}</span>
+    </a></li>
     {% endfor %}
+  </ul>
+  <h3>更多分類</h3>
+  <ul class="link-grid">
+    {% for c in categories if not c.primary %}
+    <li><a href="c/{{ c.slug }}.html" title="{{ c.blurb }}">{{ c.short }}</a> <span class="count">{{ c.count }}
+      {%- if c.up %} <span class="up">漲 {{ c.up }}</span>{% endif %}
+      {%- if c.down %} <span class="down">降 {{ c.down }}</span>{% endif %}</span></li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="promo">
+  <div class="wrap">
+    <h2>任選兩天，<span class="phrase">比一比</span></h2>
+    <p>自 {{ history_start_text }}起，<span class="phrase">{{ '{:,}'.format(snapshot_count) }} 份快照全都留著。</span></p>
+    <a class="btn" href="compare.html">打開歷史比價</a>
+    <div class="ruler" aria-hidden="true" style="--from:{{ timeline.from_pos }}%">
+      <span class="handle handle-from">{{ timeline.from_text }}</span>
+      <span class="handle handle-to">{{ timeline.to_text }}</span>
+      {% for density in ('fine', 'coarse') %}
+      <svg class="{{ density }}" viewBox="0 0 {{ timeline.days }} 1" preserveAspectRatio="none"><path d="{{ timeline[density] }}"/></svg>
+      <svg class="{{ density }} picked" viewBox="0 0 {{ timeline.days }} 1" preserveAspectRatio="none"><path d="{{ timeline[density] }}"/></svg>
+      {% endfor %}
+      <ol>{% for m in timeline.labels %}<li style="--at:{{ m.pos }}%">{{ m.text }}</li>{% endfor %}</ol>
+    </div>
   </div>
 </section>
 
-<section class="faq">
+<section class="wrap section faq">
   <h2>常見問題</h2>
-  {% for item in faq %}
-  <details{% if loop.first %} open{% endif %}>
-    <summary><h3>{{ item.q }}</h3></summary>
-    <p>{{ item.a }}</p>
-  </details>
-  {% endfor %}
+  <div>
+    {% for item in faq %}
+    <details name="faq"{% if loop.first %} open{% endif %}>
+      <summary><h3>{{ item.q }}</h3>{{ ui.chevron('down') }}</summary>
+      <p>{{ item.a }}</p>
+    </details>
+    {% endfor %}
+  </div>
 </section>
-
 {% endblock %}

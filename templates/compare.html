@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% import "_macros.html" as ui %}
+{% block head %}
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js" defer></script>
+  <script type="module" src="app.js"></script>
+{% endblock %}
+{% macro pick(side, label) %}
+<fieldset class="pick">
+  <legend>{{ label }}</legend>
+  <input type="date" name="date{{ side }}" aria-label="{{ label }}：日期" required>
+  <select name="file{{ side }}" aria-label="{{ label }}：時間"></select>
+</fieldset>
+{% endmacro %}
+
+{% block content %}
+<section class="hero wrap">
+  <h1>歷史比價</h1>
+  <p class="lede">任選兩個時間點，看這段期間<span class="phrase">誰漲、誰跌、誰上架、誰下架。</span></p>
+  <form class="card picker" id="picker">
+    {{ pick('A', '舊') }}
+    <svg class="arrow" viewBox="0 0 48 20" aria-hidden="true"><path d="M1 10h46m-9-9 9 9-9 9"/></svg>
+    {{ pick('B', '新') }}
+    <button class="btn">比較</button>
+  </form>
+  <noscript><p class="empty">比價工具需要開啟 JavaScript 才能使用。</p></noscript>
+  <p class="empty" id="status" role="status">載入資料中…</p>
+</section>
+
+<section class="wrap result" id="result" hidden>
+  <header>
+    <div>
+      <h2 id="summary"></h2>
+      <p class="totals" id="totals"></p>
+    </div>
+    <div class="view">
+      <fieldset class="segment">
+        <legend class="sr-only">顯示範圍</legend>
+        <label><input type="radio" name="view" value="changed" checked>只看變動</label>
+        <label><input type="radio" name="view" value="all"><span id="all-label">全部商品</span></label>
+      </fieldset>
+      <button class="more" id="expand" type="button">全部展開</button>
+    </div>
+  </header>
+  <p class="notice" id="notice" hidden></p>
+  <div class="groups" id="groups"></div>
+</section>
+<script type="application/json" id="category-data">{{ category_data|tojson }}</script>
+{% endblock %}

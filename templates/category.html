@@ -1,143 +1,116 @@
 {% extends "base.html" %}
+{% import "_macros.html" as ui %}
+{% macro price_row(p, with_prev) %}
+<tr>
+  {{ ui.product(p) }}
+  {{ ui.spec(p) }}
+  <td class="price">${{ '{:,}'.format(p.price) }}</td>
+  {% if with_prev %}
+  {{ ui.change(p) }}
+  {% else %}
+  <td class="change {{ p.status }}">{% if p.status == 'new' %}新增{% elif p.diff %}{{ p.diff|signed_money }}{% endif %}</td>
+  {% endif %}
+</tr>
+{% endmacro %}
+
 {% block content %}
+{% include "_art.svg" %}
 
-<nav class="breadcrumb" aria-label="麵包屑">
-  <a href="{{ root }}index.html">原價屋價格追蹤</a>
-  <span aria-hidden="true">›</span>
-  <span>{{ category.name }}</span>
-</nav>
-
-<article class="page-intro">
-  <h1>{{ category.name }} 價格列表</h1>
-  <p class="lede">
-    原價屋（CoolPC）{{ category.blurb }}的最新報價，共 <strong>{{ items|length }}</strong> 項商品，
-    價格區間為 <strong>${{ '{:,}'.format(price_min) }}</strong> 至 <strong>${{ '{:,}'.format(price_max) }}</strong>，
-    中位數 <strong>${{ '{:,}'.format(price_median) }}</strong>（新台幣）。
-  </p>
-  <p>
-    資料擷取於 <time datetime="{{ updated_iso }}">{{ updated_display }}</time>。
-    與前一日快照（{{ compare_from_display }}）相比，
-    本分類有 <strong>{{ cat_stats.up }}</strong> 項漲價、<strong>{{ cat_stats.down }}</strong> 項降價、
-    <strong>{{ cat_stats.new }}</strong> 項新上架。
-    完整歷史走勢可使用<a href="{{ root }}compare.html">歷史比價工具</a>查詢。
-  </p>
-</article>
+<section class="hero hero-split wrap">
+  <div>
+    <h1>{{ category.short }}</h1>
+    <p class="figures"><span class="phrase">{{ items|length }} 項商品，</span><span class="phrase">${{ '{:,}'.format(price_min) }} 到 ${{ '{:,}'.format(price_max) }}，</span><span class="phrase">中位數 ${{ '{:,}'.format(price_median) }}。</span></p>
+    <p class="lede">跟前一天比，
+      {%- set parts = [] %}
+      {%- for key, word in (('up', '漲價'), ('down', '降價'), ('new', '新上架')) if cat_stats[key] %}{% set _ = parts.append(cat_stats[key] ~ ' 項' ~ word) %}{% endfor %}
+      {{- parts|join('、') if parts else '價格沒有變動' }}。</p>
+    <p class="actions">
+      <a class="btn" href="#price-list">看完整價格表</a>
+      <a class="more" href="{{ root }}compare.html">比較歷史價格{{ ui.chevron() }}</a>
+    </p>
+    <p class="caption">{{ category.blurb }}的原價屋報價，<span class="phrase">更新於 <time datetime="{{ updated_iso }}">{{ updated_display }}</time></span></p>
+  </div>
+  {% if category.primary %}{{ ui.art(category.slug) }}{% endif %}
+</section>
 
 {% if movers %}
-<section class="movers">
-  <h2>{{ category.name }} 近期價格異動</h2>
-  <div class="table-scroll">
-    <table class="compare-table movers-table">
-      <caption class="sr-only">{{ category.name }} 近期價格異動列表</caption>
-      <thead>
-        <tr>
-          <th scope="col" class="th-name">商品名稱</th>
-          <th scope="col" class="th-price">前次價格</th>
-          <th scope="col" class="th-price">目前價格</th>
-          <th scope="col" class="th-diff">價差</th>
-          <th scope="col" class="th-pct">%</th>
-        </tr>
-      </thead>
-      <tbody>
-        {% for p in movers %}
-        <tr>
-          <th scope="row" class="td-name">{{ p.name|name_html }}</th>
-          <td class="td-price td-prev">${{ '{:,}'.format(p.prev_price) }}</td>
-          <td class="td-price td-cur">${{ '{:,}'.format(p.price) }}</td>
-          <td class="td-diff {{ 'up' if p.diff > 0 else 'down' }}">{{ '+' if p.diff > 0 else '-' }}${{ '{:,}'.format(p.diff|abs) }}</td>
-          <td class="td-pct {{ 'up' if p.diff > 0 else 'down' }}">{{ '+' if p.diff > 0 else '' }}{{ '%.1f'|format(p.pct) }}%</td>
-        </tr>
-        {% endfor %}
-      </tbody>
-    </table>
+<section class="band">
+  <div class="wrap">
+    <h2>{{ '這次漲最多的' if not cat_stats.down else '這次降最多的' if not cat_stats.up else '這次變動最大的' }}</h2>
+    <div class="card top-movers">
+      <table class="rows stacked">
+        <caption class="sr-only">{{ category.name }} 近期價格異動</caption>
+        <thead><tr><th scope="col">商品</th><th scope="col">規格</th><th scope="col">目前價格</th><th scope="col">前次價格與漲跌</th></tr></thead>
+        <tbody>
+          {% for p in movers %}
+          {{ price_row(p, true) }}
+          {% endfor %}
+        </tbody>
+      </table>
+      {% if movers|length > 6 %}
+      <label class="more reveal"><input type="checkbox">顯示全部 {{ movers|length }} 項{{ ui.chevron('down') }}</label>
+      {% endif %}
+    </div>
   </div>
 </section>
 {% endif %}
 
-<section class="full-list" id="price-list">
-  <h2>{{ category.name }} 完整價格表</h2>
-  {% if sub_note %}
-  <p class="section-note">子分類名稱中重複的註記{{ sub_note }}已省略。</p>
+<section class="wrap section price-list" id="price-list">
+  <h2>完整價格表</h2>
+  {% if subcategories|length > 1 %}
+  <nav class="subs" id="subs" popover aria-label="子分類">
+    <p>子分類</p>
+    <ul>
+      {% for sub in subcategories %}
+      <li><a href="#sub-{{ loop.index }}"><span>{{ sub.label }}</span><span class="count">{{ sub.products|length }}</span></a></li>
+      {% endfor %}
+    </ul>
+  </nav>
   {% endif %}
-  <div class="list-tools">
-    {# 篩選框需要 JS（pages.js），預設隱藏，由下方的 inline script 在首次繪製前顯示
-       The filter needs JS (pages.js); it starts hidden and the inline script below reveals it before first paint #}
-    <div class="list-filter" hidden>
-      <label class="sr-only" for="list-filter-input">篩選{{ category.name }}商品</label>
-      <input type="search" id="list-filter-input" placeholder="輸入型號、規格或子分類篩選" autocomplete="off" enterkeyhint="search">
-      <p class="filter-status" role="status" aria-live="polite"></p>
+  <div class="list">
+    <div class="filter">
+      <label class="field">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.8"/><path d="m13 13 4.5 4.5"/></svg>
+        <span class="sr-only">篩選{{ category.short }}商品</span>
+        <input type="search" id="filter" placeholder="搜尋型號或規格" autocomplete="off" enterkeyhint="search">
+        <output id="filter-status" for="filter"></output>
+      </label>
+      {% if subcategories|length > 1 %}
+      <button class="subs-toggle" type="button" popovertarget="subs">子分類{{ ui.chevron('down') }}</button>
+      {% endif %}
     </div>
-    {% if subcategories|length > 1 %}
-    {# 子分類跳轉索引：長頁面（螢幕分類有 39 個子分類）不必一路捲到底
-       Jump links so long pages (the monitor category has 39 subcategories) don't need endless scrolling #}
-    <details class="sub-index" open>
-      <summary>子分類索引<span class="sub-count">{{ subcategories|length }}</span></summary>
-      <nav class="sub-index-links" aria-label="子分類索引">
-        {% for sub in subcategories %}
-        <a href="#sub-{{ loop.index }}">{{ sub.label }}<span class="sub-count">{{ sub.products|length }}</span></a>
-        {% endfor %}
-      </nav>
-    </details>
+    {% if sub_note %}
+    <p class="caption">子分類名稱中重複的註記{{ sub_note }}已省略。</p>
     {% endif %}
-  </div>
-  {# 首次繪製前執行，避免版面跳動：有 JS 才顯示篩選框；手機上 39 個索引連結會疊到兩個螢幕高，預設收合
-     Runs before first paint so nothing shifts: reveal the filter only when JS runs, and collapse
-     the index on phones, where 39 links stack two screens tall #}
-  <script>{
-    const tools = document.currentScript.previousElementSibling;
-    tools.querySelector('.list-filter').hidden = false;
-    const index = tools.querySelector('.sub-index');
-    if (index && matchMedia('(max-width: 768px)').matches) index.open = false;
-  }</script>
-  {% for sub in subcategories %}
-  <div class="sub-block" id="sub-{{ loop.index }}">
-    <h3>{{ sub.label }}<span class="sub-count">{{ sub.products|length }} 項</span></h3>
-    <div class="table-scroll">
-      {# 整個子分類都沒有備註或異動時，加上 no-remark / no-change 讓 CSS 隱藏整欄
-         Flag subcategories with no remarks or no changes so CSS can hide the whole column #}
-      <table class="compare-table price-table{% if not sub.has_remark %} no-remark{% endif %}{% if not sub.has_change %} no-change{% endif %}">
+    <p class="empty" id="filter-empty" hidden></p>
+    {% for sub in subcategories %}
+    <section class="sub" id="sub-{{ loop.index }}">
+      <h3><span>{{ sub.label }}</span><span class="count">{{ sub.products|length }} 項</span></h3>
+      <table class="rows">
         <caption class="sr-only">{{ category.name }} — {{ sub.label }} 商品價格表</caption>
-        <thead>
-          <tr>
-            <th scope="col" class="th-name">商品名稱</th>
-            <th scope="col" class="th-price">價格 (TWD)</th>
-            <th scope="col" class="th-diff">較前次</th>
-            <th scope="col" class="th-remark">備註</th>
-          </tr>
-        </thead>
+        <thead><tr><th scope="col">商品</th><th scope="col">規格</th><th scope="col">價格 (TWD)</th><th scope="col">較前次</th></tr></thead>
         <tbody>
           {% for p in sub.products %}
-          <tr>
-            <th scope="row" class="td-name">{{ p.name|name_html }}</th>
-            <td class="td-price">${{ '{:,}'.format(p.price) }}</td>
-            <td class="td-diff {{ p.status }}">
-              {%- if p.status == 'up' %}+${{ '{:,}'.format(p.diff) }}
-              {%- elif p.status == 'down' %}-${{ '{:,}'.format(-p.diff) }}
-              {%- elif p.status == 'new' %}<span class="badge badge-new">✦ 新增</span>
-              {%- else %}—{% endif %}
-            </td>
-            <td class="td-remark">{{ p.remark }}</td>
-          </tr>
+          {{ price_row(p, false) }}
           {% endfor %}
         </tbody>
       </table>
-    </div>
-  </div>
-  {% endfor %}
-  {# 捲過篩選框與索引後才由 pages.js 顯示，點了回到列表頂端
-     pages.js shows this once the filter and index scroll out of view; it jumps back to the list top #}
-  <a class="back-to-list" href="#price-list" hidden aria-label="回到價格表頂端的篩選與子分類索引" title="回到篩選與子分類索引">↑</a>
-</section>
-
-<section class="other-cats">
-  <h2>其他分類</h2>
-  <div class="cat-links">
-    {% for c in nav_categories %}{% if c.slug != category.slug %}
-    <a href="{{ root }}c/{{ c.slug }}.html">{{ c.name }}</a>
-    {% endif %}{% endfor %}
+    </section>
+    {% endfor %}
   </div>
 </section>
 
+<section class="wrap section other">
+  <header>
+    <h2>看看其他分類</h2>
+    <a class="more" href="{{ root }}index.html#categories">全部分類{{ ui.chevron() }}</a>
+  </header>
+  <ul class="shelf">
+    {% for c in nav_categories if c.primary and c.slug != category.slug %}
+    <li><a href="{{ root }}c/{{ c.slug }}.html">{{ ui.art(c.slug) }}{{ c.short }}</a></li>
+    {% endfor %}
+  </ul>
+</section>
 {% endblock %}
 
 {% block scripts %}

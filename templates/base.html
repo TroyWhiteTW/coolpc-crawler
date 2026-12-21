@@ -1,21 +1,23 @@
+{% import "_macros.html" as ui %}
 <!DOCTYPE html>
-<html lang="zh-TW">
+<html lang="zh-Hant-TW">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>{{ page_title }}</title>
   <meta name="description" content="{{ description }}">
   <meta name="author" content="TroyWhiteTW">
-  <meta name="theme-color" content="#0b0f1a">
-  {# 首次繪製前還原使用者選的主題，避免深淺閃爍；預設深色，切換邏輯在 theme.js
-     Restore the saved theme before first paint to avoid a flash; dark by default, toggle logic lives in theme.js #}
-  <script>try{localStorage.getItem('theme')==='light'&&(document.documentElement.dataset.theme='light')}catch{}</script>
+  <meta name="theme-color" content="#f9f9fb" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#161617" media="(prefers-color-scheme: dark)">
+  <script>{
+    let theme;
+    try { theme = localStorage.getItem('theme') } catch {}
+    document.documentElement.dataset.theme = theme ?? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  }</script>
   <link rel="canonical" href="{{ canonical }}">
   <link rel="icon" type="image/svg+xml" href="{{ root }}favicon.svg">
-  {# 允許搜尋引擎與 AI 摘要完整取用內容 Allow full snippet extraction for search and AI summaries #}
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
-  <!-- Open Graph 分享標籤 Open Graph tags -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="{{ page_title }}">
   <meta property="og:description" content="{{ description }}">
@@ -27,83 +29,73 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="原價屋價格追蹤 — CoolPC Price Tracker">
 
-  <!-- Twitter 卡片 Twitter card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{{ page_title }}">
   <meta name="twitter:description" content="{{ description }}">
   <meta name="twitter:image" content="{{ base_url }}og-image.png">
 
-  {# 中文字型改用系統字型，只載入數字用的等寬字：Noto Sans TC 切片每頁要 1 到 2 MB
-     Chinese text uses system fonts; only the mono face for figures is downloaded, since
-     Noto Sans TC slices cost 1 to 2 MB per page #}
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ root }}style.css">
-  <link rel="stylesheet" href="{{ root }}pages.css">
-
+  <script type="module" src="{{ root }}theme.js"></script>
+  {% block head %}{% endblock %}
+  {% if jsonld %}
   <script type="application/ld+json">{{ jsonld | safe }}</script>
+  {% endif %}
 </head>
 <body>
+<a class="skip" href="#main">跳到主要內容</a>
 
-<header class="site-header">
-  <div class="header-inner">
-    <a class="header-brand" href="{{ root }}index.html">
-      <div class="brand-icon">
-        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
-          <rect x="2" y="8" width="4" height="18" rx="1" fill="var(--accent)"/>
-          <rect x="8" y="4" width="4" height="22" rx="1" fill="var(--accent)" opacity="0.7"/>
-          <rect x="14" y="12" width="4" height="14" rx="1" fill="var(--accent)" opacity="0.5"/>
-          <rect x="20" y="2" width="4" height="24" rx="1" fill="var(--accent)" opacity="0.85"/>
-        </svg>
-      </div>
-      <div>
-        <span class="brand-title">原價屋價格追蹤</span>
-        <span class="brand-sub">CoolPC Price Tracker</span>
-      </div>
-    </a>
-    <div class="header-right">
-      <div class="header-meta">
-        更新於 <time datetime="{{ updated_iso }}">{{ updated_display }}</time>
-      </div>
-      <button class="theme-toggle" type="button" role="switch" aria-checked="false" aria-label="淺色模式" title="切換淺色／深色模式"></button>
-    </div>
+<header class="site-nav">
+  <div class="wrap bar">
+    <a class="brand" href="{{ root }}index.html">{{ ui.logo() }}原價屋價格追蹤</a>
+    <nav class="bar-links" aria-label="主要分類">
+      {% for c in nav_categories if c.primary %}
+      <a href="{{ root }}c/{{ c.slug }}.html"{% if nav_active == c.slug %} aria-current="page"{% endif %}>{{ c.short }}</a>
+      {% endfor %}
+      <button type="button" popovertarget="menu">全部分類{{ ui.chevron('down') }}</button>
+      <a href="{{ root }}compare.html"{% if nav_active == 'compare' %} aria-current="page"{% endif %}>歷史比價</a>
+    </nav>
+    <button class="icon-btn theme-toggle" type="button" role="switch" aria-checked="false" aria-label="深色模式">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path class="moon" d="M16.8 12.2A7 7 0 0 1 7.8 3.2a7 7 0 1 0 9 9Z"/><g class="sun"><circle cx="10" cy="10" r="3.4"/><path d="M10 2v1.8M10 16.2V18M2 10h1.8M16.2 10H18M4.3 4.3l1.3 1.3M14.4 14.4l1.3 1.3M4.3 15.7l1.3-1.3M14.4 5.6l1.3-1.3"/></g></svg>
+    </button>
+    <button class="icon-btn menu-toggle" type="button" popovertarget="menu" aria-label="選單">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path class="line-1" d="M1.5 6.5h17"/><path class="line-2" d="M1.5 13.5h17"/></svg>
+    </button>
+  </div>
+  <div class="menu" id="menu" popover>
+    <nav class="wrap" aria-label="全部分類">
+      <ul class="menu-top">
+        <li><a href="{{ root }}index.html"{% if nav_active == 'home' %} aria-current="page"{% endif %}>首頁</a></li>
+        <li><a href="{{ root }}compare.html"{% if nav_active == 'compare' %} aria-current="page"{% endif %}>歷史比價</a></li>
+      </ul>
+      {% for label, primary in (('主要零組件', true), ('更多分類', false)) %}
+      <section class="{{ 'menu-primary' if primary else 'menu-more' }}">
+        <p id="menu-{{ loop.index }}">{{ label }}</p>
+        <ul aria-labelledby="menu-{{ loop.index }}">
+          {% for c in nav_categories if c.primary == primary %}
+          <li><a href="{{ root }}c/{{ c.slug }}.html"{% if nav_active == c.slug %} aria-current="page"{% endif %}>{{ c.short }}</a></li>
+          {% endfor %}
+        </ul>
+      </section>
+      {% endfor %}
+    </nav>
   </div>
 </header>
 
-<nav class="cat-nav" aria-label="商品分類">
-  <div class="cat-nav-inner">
-    <a href="{{ root }}index.html"{% if nav_active == 'home' %} class="active" aria-current="page"{% endif %}>總覽</a>
-    {% for c in nav_categories %}
-    <a href="{{ root }}c/{{ c.slug }}.html"{% if nav_active == c.slug %} class="active" aria-current="page"{% endif %}>{{ c.short }}</a>
-    {% endfor %}
-    <a href="{{ root }}compare.html" class="nav-tool">歷史比價工具 →</a>
-  </div>
-</nav>
-{# 手機導覽列為橫向捲動，導覽列一解析完就把目前分類捲到列中央；只改 scrollLeft，不影響頁面垂直位置
-   The nav scrolls horizontally on phones; center the active chip as soon as the nav is parsed,
-   touching scrollLeft only so the page's vertical position is unaffected #}
-<script>{
-  const active = document.querySelector('.cat-nav-inner a.active');
-  const nav = active?.parentElement;
-  if (nav && nav.scrollWidth > nav.clientWidth) {
-    nav.scrollLeft = active.offsetLeft - (nav.clientWidth - active.offsetWidth) / 2;
-  }
-}</script>
-
-<main class="page-main">
+<main id="main">
 {% block content %}{% endblock %}
 </main>
 
 <footer class="site-footer">
-  <p>coolpc-crawler &middot; 資料來源：<a href="https://www.coolpc.com.tw/evaluate.php" target="_blank" rel="noopener nofollow">原價屋線上估價</a> &middot; <a href="https://github.com/TroyWhiteTW/coolpc-crawler" target="_blank" rel="noopener">GitHub</a></p>
-  <p class="footer-note">本站為非官方的開源價格記錄工具，與原價屋（欣亞數位）無任何隸屬關係。價格僅供參考，實際售價與供貨狀況請以原價屋官方網站為準。</p>
+  <div class="wrap">
+    <p>本站為非官方的開源價格記錄工具，與原價屋（欣亞數位）無任何隸屬關係。價格僅供參考，實際售價與供貨狀況請以原價屋官方網站為準。</p>
+    <p class="footer-links">
+      <span>coolpc-crawler</span>
+      <a href="https://www.coolpc.com.tw/evaluate.php" target="_blank" rel="noopener nofollow">資料來源：原價屋線上估價</a>
+      <a href="https://github.com/TroyWhiteTW/coolpc-crawler" target="_blank" rel="noopener">GitHub</a>
+    </p>
+  </div>
 </footer>
-
-<script type="module" src="{{ root }}theme.js"></script>
 {% block scripts %}{% endblock %}
-
-{# Analytics 置於文件尾端，避免阻塞首屏渲染 Analytics at end of body to avoid blocking first paint #}
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-4SB0FDBZ1K"></script>
 <script>
   window.dataLayer = window.dataLayer || [];

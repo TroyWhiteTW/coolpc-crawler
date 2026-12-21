@@ -74,13 +74,16 @@ uv run python main.py build            # 由最新 ALL 快照產生靜態網站�
 ├── templates/              # Jinja2 樣板
 │   ├── base.html           # 共用 head／導覽／頁尾／JSON-LD
 │   ├── index.html          # 總覽首頁
-│   └── category.html       # 分類價格頁
+│   ├── category.html       # 分類價格頁
+│   ├── compare.html        # 歷史比價工具（SPA 外殼）
+│   ├── _macros.html        # 共用元件（圖示、商品列）
+│   └── _art.svg            # 零組件插圖
 ├── output/                 # CSV 輸出目錄（已納入版控）
 │   └── debug/              # 爬取失敗時的 HTML dump（最多保留 10 份）
 ├── docs/                   # 前端原始資源（非發布目錄）
-│   ├── compare.html        # 歷史比價工具（SPA）
-│   ├── style.css / pages.css
-│   ├── app.js / theme.js   # 比價工具邏輯／主題開關
+│   ├── style.css           # 全站樣式（淺色與深色）
+│   ├── app.js              # 比價工具邏輯
+│   ├── pages.js / theme.js # 分類頁篩選／主題開關
 │   ├── og-image.png / favicon.svg
 │   └── crawl_history.json  # 爬取歷史清單（自動產生）
 ├── _site/                  # build 產物（gitignored，Actions 部署來源）
@@ -120,7 +123,7 @@ debug HTML 位置：`output/debug/coolpc_YYYYMMDD_HHMMSS.html`（時間戳對齊
 
 | 頁面 | 網址 | 說明 |
 |---|---|---|
-| 總覽首頁 | `/` | 最新報價統計、漲跌幅 TOP 10（同一分類最多 3 項）、分類索引、常見問題 |
+| 總覽首頁 | `/` | 當日漲跌分布圖、漲跌幅 TOP 5（同一分類最多 3 項）、分類索引、常見問題 |
 | 分類頁 | `/c/<slug>.html` | 單一分類完整價格表，依子分類分組，可即時篩選；商品數達 5 項的分類各一頁（目前 30 頁） |
 | 歷史比價工具 | `/compare.html` | 任選兩份快照比對（client-side 渲染的 SPA） |
 
@@ -129,7 +132,8 @@ debug HTML 位置：`output/debug/coolpc_YYYYMMDD_HHMMSS.html`（時間戳對齊
 
 - 首頁與分類頁以**最新一份 ALL 快照**為準，並與至少 20 小時前（通常是前一日同時段）的 ALL 快照比較漲跌；MAIN 快照只會出現在比價工具，因此 11:05 與 19:05 的爬取不會更新首頁的「更新於」時間
 - build 另會產生 `sitemap.xml`、`robots.txt`（明確允許主要 AI 爬蟲）與舊網址 `/docs/index.html` 的轉址頁；所有頁面皆含 GA4 追蹤碼
-- 右上角開關可切換淺色／深色主題，預設深色，選擇存在瀏覽器的 localStorage
+- 淺色／深色主題預設跟隨系統設定，右上角開關可手動切換，選擇存在瀏覽器的 localStorage
+- 樣式使用 CSS nesting、`light-dark()`、`:has()` 與 Popover API，需 Chrome 123／Safari 17.5／Firefox 125 以上（2024 年春季之後的版本）
 
 ### 部署
 
@@ -251,13 +255,16 @@ Use `--all` to scrape all 30 categories.
 ├── templates/              # Jinja2 templates
 │   ├── base.html           # Shared head / nav / footer / JSON-LD
 │   ├── index.html          # Overview homepage
-│   └── category.html       # Per-category price page
+│   ├── category.html       # Per-category price page
+│   ├── compare.html        # Historical comparison tool (SPA shell)
+│   ├── _macros.html        # Shared parts (icons, product rows)
+│   └── _art.svg            # Component illustrations
 ├── output/                 # CSV output directory (tracked by Git)
 │   └── debug/              # HTML dumps from failed crawls (at most 10 kept)
 ├── docs/                   # Frontend source assets (not the publish directory)
-│   ├── compare.html        # Historical comparison tool (SPA)
-│   ├── style.css / pages.css
-│   ├── app.js / theme.js   # comparison tool logic / theme toggle
+│   ├── style.css           # Site-wide styles (light and dark)
+│   ├── app.js              # Comparison tool logic
+│   ├── pages.js / theme.js # Category filter / theme toggle
 │   ├── og-image.png / favicon.svg
 │   └── crawl_history.json  # Crawl history list (auto-generated)
 ├── _site/                  # Build output (gitignored, deployed by Actions)
@@ -297,7 +304,7 @@ Published via GitHub Pages; `main.py build` regenerates the static pages after e
 
 | Page | URL | Description |
 |---|---|---|
-| Overview | `/` | Latest stats, top 10 movers (at most 3 per category), category index, FAQ |
+| Overview | `/` | Chart of the day's price changes, top 5 movers (at most 3 per category), category index, FAQ |
 | Category page | `/c/<slug>.html` | Full price table for one category grouped by subcategory, with a live filter; one page per category with at least 5 items (currently 30 pages) |
 | Comparison tool | `/compare.html` | Compare any two snapshots (client-side rendered SPA) |
 
@@ -305,7 +312,8 @@ The homepage and category pages are **static HTML generated at build time**, wit
 
 - The homepage and category pages use the **newest ALL snapshot** and diff it against the newest ALL snapshot at least 20 hours older (normally the same slot on the previous day); MAIN snapshots only appear in the comparison tool, so the 11:05 and 19:05 crawls don't move the "updated at" time on the homepage
 - The build also emits `sitemap.xml`, `robots.txt` (explicitly allowing major AI crawlers) and a redirect page for the legacy `/docs/index.html` URL; every page includes the GA4 tag
-- A switch in the top-right corner toggles the light / dark theme; dark is the default and the choice is kept in the browser's localStorage
+- The light / dark theme follows the system setting by default; the switch in the top-right corner overrides it and the choice is kept in the browser's localStorage
+- Styles use CSS nesting, `light-dark()`, `:has()` and the Popover API, so the site needs Chrome 123 / Safari 17.5 / Firefox 125 or newer (spring 2024 onwards)
 
 ### Deployment
 
