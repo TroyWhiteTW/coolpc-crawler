@@ -7,7 +7,7 @@
   <h1><span class="sr-only">原價屋價格追蹤：</span>
     {%- for part in headline %}<span class="phrase">{{ part }}{% if headline_sep and not loop.last %}<span class="comma">{{ headline_sep }}</span>{% endif %}</span>{% endfor -%}
   </h1>
-  <p class="lede">原價屋 {{ '{:,}'.format(stats.total) }} 項商品，每天記錄 5 次。<span class="phrase">漲了還是跌了，一眼就知道。</span></p>
+  <p class="lede">原價屋 {{ '{:,}'.format(stats.total) }} 項商品，每天記錄約 5 次。<span class="phrase">漲了還是跌了，一眼就知道。</span></p>
   <p class="actions">
     {% if chart %}
     <a class="btn" href="#movers">{{ '看降價商品' if top_down else '看漲價商品' }}</a>

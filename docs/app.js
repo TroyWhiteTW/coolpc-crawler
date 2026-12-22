@@ -12,6 +12,7 @@ const categoryOf = new Map(categories.map((category, rank) => [category.name, { 
 
 const STATUS_ORDER = { up: 0, down: 1, new: 2, removed: 3, same: 4 };
 const MIN_BASELINE_AGE = 20 * 60 * 60 * 1000;
+const NOTICE_PRICE = 1;
 
 const state = { rows: [], view: 'changed', open: new Set() };
 
@@ -75,7 +76,7 @@ const loadCsv = (file) => {
         download: true,
         header: true,
         skipEmptyLines: true,
-        complete: ({ data }) => resolve(data),
+        complete: ({ data }) => resolve(data.filter(({ price }) => Number(price) !== NOTICE_PRICE)),
         error: (error) => {
           csvCache.delete(file);
           reject(error);

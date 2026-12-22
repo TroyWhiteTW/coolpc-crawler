@@ -43,6 +43,7 @@ ITEMLIST_MAX = 100
 # 商品數低於此值的分類不另開頁面，避免 thin content
 # Categories below this item count get no page, to avoid thin content
 MIN_ITEMS_PER_PAGE = 5
+NOTICE_PRICE = 1
 
 TW_TZ = timezone(timedelta(hours=8))
 
@@ -64,9 +65,9 @@ SUB_NOTE_RE = re.compile(r"\s*([〈《（(【『\[][^〈〉《》（）()【】�
 FAQ = [
     {
         "q": "這個網站的價格資料多久更新一次？",
-        "a": "每天自動擷取 5 次，台灣時間 07:05、11:05、15:05、19:05、23:05 各一次。"
-             "其中 07:05、15:05、23:05 三次涵蓋原價屋全部 30 個商品分類，"
-             "11:05 與 19:05 兩次只擷取 10 個主要 PC 零組件分類。",
+        "a": "每天自動擷取約 5 次，時間不固定。"
+             "其中約 3 次涵蓋原價屋全部 30 個商品分類，其餘只擷取 10 個主要 PC 零組件分類。"
+             "首頁與各分類頁都會標示資料的實際更新時間。",
     },
     {
         "q": "價格資料的來源是什麼？準確嗎？",
@@ -141,7 +142,8 @@ def _pick_snapshots(history: List[Dict[str, str]]) -> Tuple[Path, Optional[Path]
 def _read_snapshot(path: Path) -> List[Dict[str, str]]:
     """讀取單份 CSV 快照 Read one CSV snapshot."""
     with open(path, newline="", encoding="utf-8-sig") as f:
-        return list(csv.DictReader(f))
+        return [row for row in csv.DictReader(f)
+                if _to_int(row.get("price", "")) != NOTICE_PRICE]
 
 
 def _to_int(value: str) -> Optional[int]:
@@ -434,7 +436,7 @@ def _render_index(env, rows, meta, categories) -> str:
     }
 
     dataset_desc = (
-        "自 %s 起，每日 5 次擷取原價屋線上估價單的商品名稱、分類與價格，"
+        "自 %s 起，每日約 5 次擷取原價屋線上估價單的商品名稱、分類與價格，"
         "以 CSV 格式保存的歷史價格快照資料集。" % meta["history_start"]
     )
 
